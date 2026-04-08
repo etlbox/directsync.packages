@@ -1,4 +1,9 @@
-## ETLBox Direct Sync – Product Overview
+# ETLBox DirectSync
+
+> 🚀 Learn more about ETLBox Direct Sync, features, and downloads:  
+> 👉 https://www.directsync.net
+
+## Product Overview
 
 ETLBox Direct Sync is a Windows desktop application and command line tool that lets users move data reliably between heterogeneous systems with minimal setup. It is built on top of the ETLBox engine, so it scales to very large datasets that do not fit into memory while still being easy to configure through a modern UI. Thanks to ETLBox’s broad connector support (including SQL Server, PostgreSQL, MySQL/MariaDB, Oracle, DB2, Snowflake, SQLite, SAP ASE, and more) and its support for common formats (CSV, Excel, JSON, XML, Parquet), it is particularly well suited for complex migration projects that involve different sources, whether they come from files, databases, or web APIs.
 
